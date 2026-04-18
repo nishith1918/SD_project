@@ -1,0 +1,14 @@
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\config\CorsConfig.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\config\DataSeeder.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\controller\AuthController.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\controller\GrievanceController.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\dto\AuthDtos.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\dto\GrievanceDtos.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\model\Grievance.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\model\GrievanceStatus.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\model\Priority.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\model\Role.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\model\User.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\repository\GrievanceRepository.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\repository\UserRepository.java
+D:\Gagnesh Drive\Student Grievance Project FS\backend\src\main\java\com\studentgrievance\portal\StudentGrievancePortalApplication.java
